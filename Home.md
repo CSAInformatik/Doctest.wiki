@@ -11,3 +11,6 @@ Ein Bild von einer externen Site
 
 Ein Bild aus dem Wiki Repo  
 ![Ein Bild](images/30jahre.jpg)
+
+Eine Wichtige draw.io Grafik (Source im Wiki Repo)
+![Wichtig](images/Wichtig.png)
