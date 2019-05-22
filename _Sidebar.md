@@ -1,3 +1,3 @@
 Seiten menu
 
-[Home](../)
+[Home](../wiki/)
