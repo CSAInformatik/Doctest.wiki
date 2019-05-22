@@ -15,4 +15,4 @@ Ein Bild aus dem Wiki Repo
 Eine Wichtige draw.io Grafik (Source im Wiki Repo)
 ![Wichtig](images/Wichtig.png)
 
-[Die draw.io Grafik](https://www.draw.io/?lightbox=1&highlight=0000ff&layers=1&nav=1&title=Untitled%20Diagram.drawio#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FCSAInformatik%2FDoctest%2Fmaster%2FUntitled%2520Diagram.drawio)
+[Die draw.io Grafik](https://www.draw.io/?lightbox=1&highlight=0000ff&layers=1&nav=1&title=Untitled%20Diagram.drawio#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FCSAInformatik%2FDoctest%2Fmaster%2FUntitled%2520Diagram.drawio) (Wird direkt vom GitHub Repo geladen)
